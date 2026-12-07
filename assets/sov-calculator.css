@@ -3,7 +3,7 @@
 .sov-panel{background:#FFFFFF;border:1px solid #D8DCF0;border-radius:24px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:18px}
 .sov-step{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 .sov-step .num{font-family:'JetBrains Mono','Courier New',monospace;font-size:14px;letter-spacing:2px;color:#5B3FD9}
-.sov-step h3{margin:0;font-size:clamp(22px,2.2vw,28px);color:#14142B}
+.sov-step h2{margin:0;font-size:clamp(22px,2.2vw,28px);color:#14142B}
 .sov-help{margin:0;font-size:16px;line-height:1.6;color:#4A4966;max-width:820px}
 .sov-help code{font-family:'JetBrains Mono','Courier New',monospace;font-size:.9em;background:#E9F0FC;padding:1px 6px;border-radius:6px}
 .sov label,.sov-lbl{display:block;font-size:14px;font-weight:700;color:#14142B;margin-bottom:6px}
@@ -57,7 +57,7 @@
 .sov-bar{display:block;height:10px;border-radius:999px;background:#ECEEF7;overflow:hidden;flex:1;min-width:60px}
 .sov-fill{display:block;height:100%;border-radius:999px;background:#A9A8C8}
 .sov-bar.you .sov-fill{background:linear-gradient(90deg,#7FDCCF,#A9CFF7 55%,#CDB9FF)}
-.sov-board h3,.sov-insights h3{margin:0 0 12px;font-size:20px;color:#14142B}
+.sov-board h2,.sov-insights h2{margin:0 0 12px;font-size:20px;color:#14142B}
 .sov-board-row{display:grid;grid-template-columns:minmax(110px,220px) 1fr 56px;gap:14px;align-items:center;padding:7px 0}
 .sov-board-name{font-size:15px;color:#14142B;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sov-board-row.is-you .sov-board-name{font-weight:700}
@@ -205,7 +205,7 @@
 /* Copy-ready prompts */
 .sov-shared{display:flex;flex-direction:column;gap:14px}
 .sov-prompts{background:#F4F7FD;border:1px solid #D8DCF0;border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
-.sov-prompts h4{margin:0;font-size:18px;color:#14142B}
+.sov-prompts h3{margin:0;font-size:18px;color:#14142B}
 .sov-prompts .sov-help{margin:0}
 .sov-prompt-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .sov-prompt{display:flex;align-items:center;gap:12px;background:#FFFFFF;border:1px solid #E4E1F2;border-radius:12px;padding:10px 12px;position:relative}
@@ -255,8 +255,8 @@
 .sov-start{display:inline-block;margin-left:8px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#FFFFFF;background:#5B3FD9;border-radius:999px;padding:3px 12px;vertical-align:middle}
 /* Advanced step 1: You and Competitors */
 .sov-ent-you{background:#F1ECFD;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
-.sov-ent-you h4,.sov-ent-comps h4{margin:0;font-size:20px;color:#14142B}
-.sov-ent-you h4{color:#3C2A8A}
+.sov-ent-you h3,.sov-ent-comps h3{margin:0;font-size:20px;color:#14142B}
+.sov-ent-you h3{color:#3C2A8A}
 .sov-ent-you .sov-help,.sov-ent-comps > .sov-help{margin:0}
 .sov-ent-comps{display:flex;flex-direction:column;gap:10px;border-top:1px solid #ECEEF7;padding-top:18px}
 .sov-ent-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
@@ -286,3 +286,6 @@
 .sov-step .sov-start{margin-left:4px;align-self:center}
 .sov-start-soft{background:#E2F6F2;color:#085041}
 @media (max-width:1100px){.sov-how{flex-direction:column;align-items:flex-start}.sov-how li span:last-child{white-space:normal}}
+/* Heading levels fixed Dec 2026 (h3→h2, h4→h3): keep the original look */
+.sov-layout h2{font-weight:700;letter-spacing:-0.01em;line-height:1.2}
+.sov-layout h3{font-family:'DM Sans',sans-serif;letter-spacing:normal;line-height:normal}

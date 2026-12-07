@@ -11,7 +11,7 @@
     dots.forEach(function(d){
       var row=d.closest('tr'), col=Array.prototype.indexOf.call(row.children,d.parentNode);
       var label=row.querySelector('th').textContent+' · '+heads[col];
-      d.setAttribute('aria-label',label+(d.classList.contains('no')?': tested, not visible yet':': visible'));
+      d.setAttribute('aria-label',(d.textContent.trim()?d.textContent.trim()+', ':'')+label+(d.classList.contains('no')?': tested, not visible yet':': visible'));
       if(label==='Hoodie designer · AI Overviews') d.setAttribute('aria-pressed','true'); else d.setAttribute('aria-pressed','false');
       d.addEventListener('click',function(){
         dots.forEach(function(x){x.setAttribute('aria-pressed',x===d?'true':'false');});

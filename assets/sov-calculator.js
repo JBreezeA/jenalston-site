@@ -245,7 +245,7 @@ if (r.isPage) cells.push(el('td', { text: fmtPct(pct(m.dom, p.t.dom)) }));
 if (r.hasNames) cells.push(el('td', { text: fmtPct(pct(m.men, p.t.men)) }));
 return el('tr', null, cells);
 });
-out.appendChild(el('h4', { class: 'sov-sub-h', text: 'By platform' }));
+out.appendChild(el('h3', { class: 'sov-sub-h', text: 'By platform' }));
 out.appendChild(el('div', { class: 'sov-table-wrap' }, [el('table', { class: 'sov-table' }, [el('thead', null, [el('tr', null, head)]), el('tbody', null, body)])]));
 var scored = r.platforms.filter(function (p) { return p.t[L.k] > 0; }).map(function (p) { return { name: p.name, v: pct(p.t.by.you[L.k], p.t[L.k]) }; });
 if (r.platforms.length > 1 && scored.length) {

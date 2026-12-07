@@ -1,8 +1,9 @@
 ---
 title: "GEO for Small Businesses: A Beginner's Guide"
+h1: "GEO for Small Businesses: A Beginner's Guide to Showing Up in AI Answers"
 description: "Customers ask ChatGPT, Gemini and Google's AI for recommendations. Here's how small businesses can show up in those answers, with a checklist to start now."
 date: 2026-10-09 08:00:00 -0400
-last_modified_at: 2026-11-08 09:00:00 -0500
+last_modified_at: 2026-12-07 09:00:00 -0500
 image: /images/geo-guide-header.jpg
 image_alt: "Illustration of an AI assistant answering the question 'Who makes the best custom wedding cakes near me?' and recommending a local bakery first, with the bakery's website, customer reviews and local news listed as sources."
 takeaways:
@@ -45,7 +46,7 @@ You'll also hear **AEO** (answer engine optimization). The two overlap heavily. 
 >
 > SEO aims to rank your pages high in search results. GEO aims to get your business mentioned, cited or recommended inside AI-generated answers. GEO builds on SEO, because AI tools often draw on the websites that already rank well.
 
-GEO builds on SEO rather than replacing it. AI systems often pull from search engine results and the websites that rank well in traditional search, so the basics of SEO still matter: a fast, clear website, helpful content and a solid Google Business Profile.
+GEO builds on SEO rather than replacing it. AI systems often pull from search engine results and the websites that rank well in traditional search, so the basics of SEO still matter: a fast, clear website, helpful content and a solid Google Business Profile. Curious about timing? Here's [how long SEO takes to work](/blog/how-long-does-seo-take/).
 
 What changes is the goal. SEO aims for a high ranking. GEO aims for a mention, a citation or a recommendation inside the answer itself, and AI tools gather evidence from more places than your website alone: reviews, directories, local news, forums and articles that compare businesses like yours.
 

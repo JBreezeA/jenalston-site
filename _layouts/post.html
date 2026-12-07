@@ -4,6 +4,7 @@ layout: null
 <!doctype html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -30,24 +31,27 @@ layout: null
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for item in page.faq %}{"@type":"Question","name":{{ item.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | markdownify | strip_html | strip | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 </script>
 {% endif %}
-<link rel="stylesheet" href="/assets/site.css?v=2">
-<link rel="stylesheet" href="/assets/post.css">
+<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/post.css?v=2">
 <script src="/assets/site.js" defer></script>
 {% include analytics.html %}
 </head>
 <body>
 <div class="u46">
 <header class="u8">
-<a class="u9" href="/" aria-label="Jen Alston, Discoverable by Design, home">
+<a class="u9" href="/">
 <span class="brand-row"><span class="u10">jen alston</span>
-<span class="u11">[1]</span></span>
+<span class="u11" aria-hidden="true">[1]</span></span>
 <span class="brand-dba">Discoverable by Design</span>
 </a>
 <nav class="u12" aria-label="Main">
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="nav-toggle-txt">Menu</span></button>
+<div class="nav-links" id="nav-links">
 <a class="u3" href="/about">About</a>
 <a class="u3" href="/case-studies">Case Studies</a>
 <details class="nav-dd u13"> <summary class="u14">Expertise <span class="u15" aria-hidden="true">&#9660;</span></summary> <div class="u16"> <a class="u1" href="/geo-aeo-services"  >GEO &amp; AEO</a> <a class="u1" href="/ai-visibility-audit">AI Visibility Audit</a> <a class="u1" href="/seo-services" >SEO</a> <a class="u1" href="/enterprise-seo">Enterprise SEO &amp; GEO</a> <a class="u1" href="/small-business-seo">Small Business SEO &amp; GEO</a> <a class="u1" href="/ai-share-of-voice-calculator">Free AI SOV calculator</a>
-<a class="u17" href="/expertise">All expertise &#8594;</a> </div> </details>  <a class="u65" href="/blog/" aria-current="page">Blog</a>
+<a class="u17" href="/expertise">All expertise &#8594;</a> </div> </details>  <a class="u65" href="/blog/" aria-current="page">Blog</a> <a class="u3" href="/search" aria-label="Search site" style="display:inline-flex;align-items:center;padding:11px 2px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+</div>
 <a class="u18" href="/contact">Let's talk</a>
 </nav>
 </header>
@@ -57,7 +61,7 @@ layout: null
 <header class="u209">
 <div class="u210">
 <a class="u211" href="/blog/">[1] Blog</a>
-<h1 class="u212">{{ page.title }}</h1>
+<h1 class="u212">{{ page.h1 | default: page.title }}</h1>
 <p class="u213">{{ page.description }}</p>
 <div class="u214">By Jennifer Alston · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.last_modified_at %} · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time>{% endif %} · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</div>
 </div>
@@ -127,10 +131,10 @@ layout: null
 <footer class="u19">
 <div class="u20">
 <div class="u21">
-<div class="u136">
-<span class="u224">jen alston</span>
-<span ...>[1]</span>
-</div>
+<a class="u26" href="/">
+<span class="u27">jen alston</span>
+<span class="u28" aria-hidden="true">[1]</span>
+</a>
 <div class="u22">Discoverable by Design</div>
 </div>
 <div class="u23">
@@ -142,5 +146,6 @@ layout: null
 </div>
 </footer>
 </div>
+<script>document.querySelectorAll(".post-body table,.post-body pre").forEach(function(t){t.tabIndex=0;t.setAttribute("role","region");t.setAttribute("aria-label",t.tagName=="PRE"?"Code example, scroll sideways for more":"Table, scroll sideways for more");});</script>
 </body>
 </html>

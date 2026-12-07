@@ -1,0 +1,20 @@
+---
+layout: null
+sitemap: false
+---
+{%- assign skip = "/404.html,/thanks.html,/search,/search.html,/search.json" | split: "," -%}
+[
+{%- assign first = true -%}
+{%- for p in site.pages -%}
+{%- if p.title -%}
+{%- unless skip contains p.url or p.url contains ".json" or p.url contains ".xml" or p.url contains ".txt" -%}
+{%- unless first %},{% endunless -%}{%- assign first = false -%}
+{"title":{{ p.title | jsonify }},"url":{{ p.canonical | default: p.url | jsonify }},"type":"Page","description":{{ p.description | strip_newlines | jsonify }},"content":{{ p.content | strip_html | normalize_whitespace | truncatewords: 400 | jsonify }}}
+{%- endunless -%}
+{%- endif -%}
+{%- endfor -%}
+{%- for p in site.posts -%}
+{%- unless first %},{% endunless -%}{%- assign first = false -%}
+{"title":{{ p.title | jsonify }},"url":{{ p.url | jsonify }},"type":"Blog post","description":{{ p.description | strip_newlines | jsonify }},"content":{{ p.content | strip_html | normalize_whitespace | truncatewords: 400 | jsonify }}}
+{%- endfor -%}
+]

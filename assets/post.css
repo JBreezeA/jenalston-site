@@ -43,3 +43,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #A084FF;outline-offset:3p
 .post-body p:has(>img)+p:has(>em:only-child){margin:10px 0 2em;font-size:15px;line-height:1.5;color:#4A4966}
 .post-body p:has(>img)+p>em:only-child{font-style:normal}
 .takeaways ul{margin:0;padding-left:1.2em}.takeaways li{margin-bottom:.6em}
+
+.post-body p>img.lift{border:0;box-shadow:0 22px 48px rgba(20,20,43,.22),0 3px 8px rgba(20,20,43,.10)}
+.post-body p:has(>img.lift){margin-bottom:1.8em}

@@ -1,7 +1,9 @@
 ---
 title: "The AI Share of Voice Formula (With a Worked Example)"
+h1: "How to Calculate AI Share of Voice: The Formula and a Worked Example"
 description: "The AI share of voice formula, step by step, with a real worked example from ChatGPT, Gemini and Google AI Overviews, plus two numbers to track with it."
 date: 2026-11-08 09:00:00 -0500
+last_modified_at: 2026-12-05 09:00:00 -0500
 image: /images/ai-share-of-voice-formula-header.jpg
 image_alt: "Header graphic for The AI share of voice formula, showing the worked example 5 ÷ 15 × 100 = 33% and three brands tied at 33%."
 takeaways:
